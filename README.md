@@ -1,6 +1,6 @@
 # Venus Basestation
 
-The base station I wrote for my TU/e team's Venus exploration robots: it reads the robots' telemetry
+The base station I wrote for a multi-robot exploration engineering team project: it reads the robots' telemetry
 over MQTT (or from a recorded JSONL file), keeps a map of where each robot drove and what it found,
 and shows it in a Tk mission-control dashboard that can also send start / idle / stop commands back
 to a robot.
