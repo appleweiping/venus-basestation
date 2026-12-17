@@ -1,6 +1,6 @@
 # mapping-new Branch Snapshot
 
-This directory is a copy of one branch of the Team 28 repository on TU/e GitLab. I did not write this code.
+This directory is a copy of one branch of the Team 28 repository on team GitLab. I did not write this code.
 
 - Branch represented: mapping-new
 - Source HEAD at copy time: bef05588cfd5efbabd049f2b5b6e1f586bfa974a (bef0558)

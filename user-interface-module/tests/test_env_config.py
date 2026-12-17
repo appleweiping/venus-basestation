@@ -15,7 +15,7 @@ def test_load_dotenv_populates_unset_keys(tmp_path: Path) -> None:
                 "# Venus settings",
                 "VENUS_MQTT_USERNAME=robot_43_1",
                 'VENUS_MQTT_PASSWORD="secret"',
-                "VENUS_MQTT_HOST = mqtt.ics.ele.tue.nl ",
+                "VENUS_MQTT_HOST = mqtt.rover-lab.local ",
                 "",
                 "BARE_LINE_WITHOUT_EQUALS",
             ]
@@ -29,7 +29,7 @@ def test_load_dotenv_populates_unset_keys(tmp_path: Path) -> None:
     assert loaded == [str(tmp_path / ".env")]
     assert env["VENUS_MQTT_USERNAME"] == "robot_43_1"
     assert env["VENUS_MQTT_PASSWORD"] == "secret"  # quotes stripped
-    assert env["VENUS_MQTT_HOST"] == "mqtt.ics.ele.tue.nl"  # whitespace trimmed
+    assert env["VENUS_MQTT_HOST"] == "mqtt.rover-lab.local"  # whitespace trimmed
     assert "BARE_LINE_WITHOUT_EQUALS" not in env
 
 

@@ -1,7 +1,7 @@
 Scope: the MIT License below covers the code in user-interface-module/, which
 Weiping Yan wrote. It does not cover team-project/. That folder is a copy of the
-Team 28 course repository, kept for context: libpynq-5EID0-2023-v0.3.0/ is the
-TU/e course library and keeps its own LICENSE file, and the module code was
+Team 28 course repository, kept for context: libpynq/ is the
+bundled PYNQ board support library and keeps its own LICENSE file, and the module code was
 written by the other team members.
 
 MIT License

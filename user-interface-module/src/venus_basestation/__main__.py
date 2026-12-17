@@ -188,7 +188,7 @@ def main() -> None:
     except OSError as exc:
         raise SystemExit(
             f"MQTT could not connect to {config['host']}:{config['port']}: {exc}. "
-            "Check TU/e network/VPN, broker availability, host, port, username, and password."
+            "Check network/VPN, broker availability, host, port, username, and password."
         ) from exc
 
 
@@ -220,7 +220,7 @@ def _run_send_command(args, config: dict) -> None:
     except OSError as exc:
         raise SystemExit(
             f"MQTT command could not be sent to {config['host']}:{config['port']}: {exc}. "
-            "Check TU/e network/VPN, broker availability, host, port, username, and password."
+            "Check network/VPN, broker availability, host, port, username, and password."
         ) from exc
     # The broker PUBACK proves only that the broker accepted the publish, not
     # that the robot received it — be explicit so an undelivered command is
@@ -238,7 +238,7 @@ def _run_mqtt_check(args, config: dict, state: MapState, dashboard) -> None:
     except OSError as exc:
         raise SystemExit(
             f"MQTT check could not connect to {config['host']}:{config['port']}: {exc}. "
-            "Check TU/e network/VPN, broker availability, host, port, username, and password."
+            "Check network/VPN, broker availability, host, port, username, and password."
         ) from exc
     if subscriber.connection_error:
         _finish(state, dashboard, args.save_figure, args.save_state, show=False, theme=args.theme)
@@ -317,7 +317,7 @@ def _run_mqtt_tk(args, config: dict, state: MapState, dashboard: TkDashboard) ->
         except OSError as exc:
             message = (
                 f"[{subscriber.username}] MQTT could not connect to {config['host']}:{config['port']}: {exc}. "
-                "Check TU/e network/VPN, broker availability, host, port, username, and password."
+                "Check network/VPN, broker availability, host, port, username, and password."
             )
             print(message)
             dashboard.submit("log", message)

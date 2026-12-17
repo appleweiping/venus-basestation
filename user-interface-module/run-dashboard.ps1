@@ -7,7 +7,7 @@
 # Then just run this script (from a PowerShell terminal):
 #   .\run-dashboard.ps1
 #
-# It connects to mqtt.ics.ele.tue.nl on the username-derived topic and opens
+# It connects to mqtt.rover-lab.local on the username-derived topic and opens
 # the live dashboard. With no .env it falls back to simulated demo data and
 # tells you how to connect.
 

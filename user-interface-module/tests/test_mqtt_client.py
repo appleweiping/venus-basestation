@@ -54,7 +54,7 @@ def test_mqtt_config_from_env_uses_course_defaults(monkeypatch) -> None:
 
     config = mqtt_config_from_env()
 
-    assert config["host"] == "mqtt.ics.ele.tue.nl"
+    assert config["host"] == "mqtt.rover-lab.local"
     assert config["port"] == 1883
     assert config["topics"] == ["/pynqbridge/43/send", "/pynqbridge/robot_43_1/send"]
 

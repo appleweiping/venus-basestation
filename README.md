@@ -64,7 +64,7 @@ PNG export (`--save-figure x.png`) needs matplotlib: `pip install -e ".[dashboar
 1. Copy `user-interface-module/.env.example` to `.env` and fill in `VENUS_MQTT_USERNAME`
    (for example `robot_43_1`) and `VENUS_MQTT_PASSWORD`. The `.env` file is git-ignored.
 2. Run `python -m venus_basestation` (or `.\run-dashboard.ps1` on Windows). With
-   credentials set it connects to `mqtt.ics.ele.tue.nl` and subscribes to `/pynqbridge/43/send`
+   credentials set it connects to `mqtt.rover-lab.local` and subscribes to `/pynqbridge/43/send`
    (plus the older `/pynqbridge/robot_43_1/send` form). Without credentials it says so and falls
    back to simulated data.
 3. For two robots at once set `VENUS_MQTT_ACCOUNTS=robot_43_1:<pw>,robot_15_1:<pw>`; robots are
@@ -105,7 +105,7 @@ Python 3.10 and 3.12 under Xvfb and replays the demo mission headless.
 ## What else is in this repository
 
 `team-project/` is a copy of the team's GitLab repository, kept so the UI module can be read in
-context: the PYNQ course library `libpynq-5EID0-2023-v0.3.0/` (course material with its own
+context: the PYNQ course library `libpynq/` (course material with its own
 license) and snapshots of my teammates' module branches (embedded software, communication,
 navigation, mapping). I did not write that code. See [`team-project/PROVENANCE.md`](team-project/PROVENANCE.md).
 

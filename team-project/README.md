@@ -15,12 +15,12 @@ Before you write a single line of code, you must set up your laptop.
 3. In the search bar at the top, type `SFTP`. Look for the one by **Natizyskunk** and click **Install**.
 
 ## SSH Security Setup ("Password-Free" Connection)
-Since we use TU/e Single Sign-On (SSO), standard passwords do not work with the Git terminal. We use SSH keys to identify your laptop.
+Since we use institutional Single Sign-On (SSO), standard passwords do not work with the Git terminal. We use SSH keys to identify your laptop.
 
 ### 1. Generate your Key
 1. Open **PowerShell** on your Windows laptop or Terminal on Mac
 2. Paste this command and press **Enter**:
-   `ssh-keygen -t ed25519 -C "your_email@student.tue.nl"`
+   `ssh-keygen -t ed25519 -C "your_email@example.edu"`
 3. When it says "Enter file in which to save the key," **Press Enter** to stay with the default.
 4. When it asks for a passphrase, **Press Enter** (leave it empty). Press **Enter** again to confirm.
    *(You should see a "randomart" box made of symbols—this means it worked).*
@@ -29,7 +29,7 @@ Since we use TU/e Single Sign-On (SSO), standard passwords do not work with the 
 1. In the same PowerShell / Terminal window, paste this command to show your key:
    `cat ~/.ssh/id_ed25519.pub`
 2. Highlight the entire block of text that starts with `ssh-ed25519` and ends with your email. **Right-click** to copy it.
-3. Go to [GitLab.tue.nl](https://gitlab.tue.nl). 
+3. Go to [GitLab](https://gitlab.example.org). 
 4. Click your **Profile Icon** (top-right) -> **Edit Profile**.
 5. On the left-side menu, click **SSH Keys**.
 6. Click the **Add new key** button.

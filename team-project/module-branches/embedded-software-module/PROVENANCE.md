@@ -1,6 +1,6 @@
 # embedded-software-module Branch Snapshot
 
-This directory is a copy of one branch of the Team 28 repository on TU/e GitLab. I did not write this code.
+This directory is a copy of one branch of the Team 28 repository on team GitLab. I did not write this code.
 
 - Branch represented: embedeed-software-module
 - Source HEAD at copy time: bb6efb772eb7ad258d05170c58be5b20065667d7 (bb6efb7)

@@ -1,6 +1,6 @@
 # communication-module Branch Snapshot
 
-This directory is a copy of one branch of the Team 28 repository on TU/e GitLab. I did not write this code.
+This directory is a copy of one branch of the Team 28 repository on team GitLab. I did not write this code.
 
 - Branch represented: communication-module
 - Source HEAD at copy time: 8e2abdab6530f6763899157ba25b84532e5836d2 (8e2abda)

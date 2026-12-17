@@ -101,7 +101,7 @@ def main() -> None:
     parser.add_argument("--serial", default=os.getenv("VENUS_UART_DEVICE", "/dev/ttyUSB0"),
                         help="Serial device the firmware writes to (CONFIRM with the board).")
     parser.add_argument("--baud", type=int, default=int(os.getenv("VENUS_UART_BAUD", "115200")))
-    parser.add_argument("--broker", default=os.getenv("VENUS_MQTT_HOST", "mqtt.ics.ele.tue.nl"))
+    parser.add_argument("--broker", default=os.getenv("VENUS_MQTT_HOST", "mqtt.rover-lab.local"))
     parser.add_argument("--port", type=int, default=int(os.getenv("VENUS_MQTT_PORT", "1883")))
     parser.add_argument("--username", default=os.getenv("VENUS_MQTT_USERNAME", ""))
     parser.add_argument("--password", default=os.getenv("VENUS_MQTT_PASSWORD", ""))

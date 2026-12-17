@@ -6,10 +6,10 @@ local `.env` file or shell environment only.
 
 ## MQTT Settings
 
-The TU/e MQTT broker is:
+The project MQTT broker is:
 
 ```text
-host: mqtt.ics.ele.tue.nl
+host: mqtt.rover-lab.local
 port: 1883
 ```
 
@@ -44,7 +44,7 @@ Copy-Item .env.example .env
 For robot B, the key fields should be:
 
 ```text
-VENUS_MQTT_HOST=mqtt.ics.ele.tue.nl
+VENUS_MQTT_HOST=mqtt.rover-lab.local
 VENUS_MQTT_USERNAME=robot_43_1
 VENUS_MQTT_PASSWORD=<robot B password>
 ```

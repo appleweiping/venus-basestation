@@ -1,6 +1,6 @@
 # algorithm-navigation-module Branch Snapshot
 
-This directory is a copy of one branch of the Team 28 repository on TU/e GitLab. I did not write this code.
+This directory is a copy of one branch of the Team 28 repository on team GitLab. I did not write this code.
 
 - Branch represented: algorithm-navigation-module
 - Source HEAD at copy time: fd7a5bc0488be78ee83c16f3967032194a401a10 (fd7a5bc)

@@ -104,7 +104,7 @@ the MQTT username, so the publish topic uses `15` for `robot_15_1` and `43` for
 `robot_43_1`:
 
 ```text
-VENUS_MQTT_HOST=mqtt.ics.ele.tue.nl
+VENUS_MQTT_HOST=mqtt.rover-lab.local
 VENUS_MQTT_USERNAME=robot_15_1
 # topic derived automatically -> /pynqbridge/15/send
 ```
@@ -116,7 +116,7 @@ the older full-username form as a compatibility fallback, so the simplest
 correct setup is to leave the topic unset.
 
 Do not commit the MQTT password. Set `VENUS_MQTT_PASSWORD` locally when running
-against the TU/e broker.
+against the project MQTT broker.
 For one topic, either `VENUS_MQTT_TOPICS` or the single-topic alias
 `VENUS_MQTT_TOPIC` is accepted.
 Use `--mqtt-check --mqtt-min-messages 0` to verify broker login and topic

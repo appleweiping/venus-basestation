@@ -14,7 +14,7 @@ ObservationHandler = Callable[[Observation], None]
 LogHandler = Callable[[str], None]
 ConnectionHandler = Callable[[bool, str], None]
 
-DEFAULT_MQTT_HOST = "mqtt.ics.ele.tue.nl"
+DEFAULT_MQTT_HOST = "mqtt.rover-lab.local"
 DEFAULT_MQTT_PORT = 1883
 # The course bridge has appeared in two topic conventions during integration:
 # older teammate test scripts used the full MQTT username, while the current
@@ -102,7 +102,7 @@ def mqtt_config_from_env() -> dict[str, str | int | list[str]]:
 
     Set VENUS_MQTT_PROFILE=test to use the HiveMQ test broker
     (energy_venus/team28/test) used by the communication-module team.
-    Default profile uses the course broker (mqtt.ics.ele.tue.nl).
+    Default profile uses the course broker (mqtt.rover-lab.local).
     """
     profile = os.getenv("VENUS_MQTT_PROFILE", "course").lower()
     username = os.getenv("VENUS_MQTT_USERNAME", "")
